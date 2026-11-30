@@ -3,7 +3,7 @@
 <img alt="Oddly Clever" src="https://raw.githubusercontent.com/oddlyclever/.github/main/brand/lockup-horizontal-light.svg" width="400">
 </picture>
 
-### &ldquo;You can&rsquo;t do that.&rdquo; &nbsp;You can now.
+### &ldquo;It doesn&rsquo;t do that.&rdquo; &nbsp;It does now.
 
 **Tools we needed. Tools you might.**
 
