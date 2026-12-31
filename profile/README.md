@@ -4,8 +4,8 @@ We build everything like a product from day one, including the tools we write to
 
 #### Libraries
 
-- **[kgit](https://github.com/oddlyclever/kgit)** — Git in pure Kotlin. Clone, commit, merge and push from inside an app, with no git binary and no native library, on JVM, Android, iOS, native and the web.
-- **[kucene](https://github.com/oddlyclever/kucene)** — Apache Lucene® ported to Kotlin Multiplatform. Reads and writes Lucene indexes, and has a lighter native format of its own.
+- <img src="https://raw.githubusercontent.com/oddlyclever/kgit/master/docs/images/kgit-icon.png" height="20" align="top"> &nbsp;**[kgit](https://github.com/oddlyclever/kgit)** — Git in pure Kotlin. Clone, commit, merge and push from inside an app, with no git binary and no native library, on JVM, Android, iOS, native and the web.
+- <img src="https://raw.githubusercontent.com/oddlyclever/kucene/master/docs/images/kucene-icon.png" height="20" align="top"> &nbsp;**[kucene](https://github.com/oddlyclever/kucene)** — Apache Lucene® ported to Kotlin Multiplatform. Reads and writes Lucene indexes, and has a lighter native format of its own.
 
 #### Upstream work
 
