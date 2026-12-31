@@ -1,3 +1,12 @@
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oddlyclever/.github/main/brand/lockup-horizontal-dark.svg">
+<img alt="Oddly Clever" src="https://raw.githubusercontent.com/oddlyclever/.github/main/brand/lockup-horizontal-light.svg" width="400">
+</picture>
+
+### It does now.
+
+**Software worth shipping.**
+
 Oddly Clever is an independent product company — experienced makers building software, owning the craft and sharing the upside. Mostly Kotlin, mostly multiplatform.
 
 We build everything like a product from day one, including the tools we write to support other products. That is why so many of them end up published on their own rather than sitting in a private repo.
